@@ -1,0 +1,103 @@
+Country_Code,Country_Name,Node_Count
+TOR,Tor network (.onion),9672
+I2P,I2P network,4782
+US,United States,2010
+DE,Germany,1003
+FR,France,277
+CA,Canada,269
+GB,United Kingdom,258
+NL,The Netherlands,243
+CH,Switzerland,181
+FI,Finland,155
+RU,Russia,127
+AU,Australia,125
+ES,Spain,109
+KR,South Korea,95
+AT,Austria,79
+CZ,Czechia,73
+SE,Sweden,73
+IT,Italy,63
+JP,Japan,60
+BR,Brazil,57
+PL,Poland,57
+SG,Singapore,55
+CN,China,42
+UA,Ukraine,42
+BE,Belgium,36
+HK,Hong Kong,36
+IE,Ireland,35
+RO,Romania,34
+BG,Bulgaria,33
+AE,United Arab Emirates,28
+DK,Denmark,27
+HU,Hungary,26
+LT,Lithuania,26
+NO,Norway,24
+TH,Thailand,24
+MX,Mexico,23
+PT,Portugal,21
+SI,Slovenia,19
+SK,Slovakia,15
+AR,Argentina,15
+ZA,South Africa,15
+NZ,New Zealand,15
+IN,India,14
+??,Unknown,12
+TW,Taiwan,12
+CJDNS,CJDNS network,11
+MD,Moldova,11
+TR,Türkiye,10
+IL,Israel,9
+ID,Indonesia,9
+LV,Latvia,8
+IR,Iran,8
+CO,Colombia,8
+LU,Luxembourg,8
+IS,Iceland,7
+HR,Croatia,7
+EE,Estonia,6
+BY,Belarus,6
+CY,Cyprus,6
+SA,Saudi Arabia,5
+GR,Greece,5
+RS,Serbia,5
+CL,Chile,5
+OM,Oman,5
+MT,Malta,4
+UY,Uruguay,4
+LI,Liechtenstein,4
+MY,Malaysia,4
+KG,Kyrgyzstan,4
+VE,Venezuela,4
+VN,Vietnam,4
+KZ,Kazakhstan,3
+QA,Qatar,3
+KW,Kuwait,3
+GE,Georgia,3
+AD,Andorra,2
+KH,Cambodia,2
+BZ,Belize,2
+PR,Puerto Rico,2
+CR,Costa Rica,2
+AZ,Azerbaijan,1
+RE,Réunion,1
+DZ,Algeria,1
+PE,Peru,1
+NG,Nigeria,1
+DO,Dominican Republic,1
+BH,Bahrain,1
+AO,Angola,1
+MO,Macao,1
+CW,Curaçao,1
+HN,Honduras,1
+PK,Pakistan,1
+JE,Jersey,1
+SV,El Salvador,1
+PH,Philippines,1
+BO,Bolivia,1
+FO,Faroe Islands,1
+GP,Guadeloupe,1
+AI,Anguilla,1
+JO,Jordan,1
+LB,Lebanon,1
+MN,Mongolia,1
