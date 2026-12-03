@@ -28,7 +28,7 @@ Interaktivní Power BI report o ceně Bitcoinu, těžebních poolech, uzlech sí
 | [Bitnodes API](https://bitnodes.io/api/) | snímek uzlů sítě (limit 10 požadavků za den) |
 | [Yahoo Finance](https://finance.yahoo.com) | cena BTC, ceny a objemy ETF |
 | [Farside Investors](https://farside.co.uk/bitcoin-etf-flow-all-data/) | denní toky kapitálu do ETF (web scraping) |
-| [open.er-api.com](https://open.er-api.com) | aktuální kurzy USD → CZK / EUR (stahuje přímo Power BI při obnovení) |
+| [open.er-api.com](https://open.er-api.com) | aktuální kurzy USD/CZK a USD/EUR (stahuje přímo Power BI při obnovení) |
  
 ## Požadavky
  
@@ -47,12 +47,12 @@ engeto-projekt-5-powerbi/
 ├── requirements.txt
 ├── BTC_PowerBI.pbix
 ├── docs/preview.png              # náhled reportu v README
-├── get_blocks.py                 # → bitcoin_blocks.csv
-├── get_pools_geo.py              # → pools_geo.csv (čte bitcoin_blocks.csv)
-├── get_market_data.py            # → btc_price.csv, etf_data.csv
-├── get_etfdata_webscraping.py    # → etf_flows.csv
-├── get_nodes_geo.py              # → nodes_geo.csv
-├── countries_eng_cs.py           # → dim_countries.csv
+├── get_blocks.py                 # vytváří bitcoin_blocks.csv
+├── get_pools_geo.py              # vytváří pools_geo.csv (čte bitcoin_blocks.csv)
+├── get_market_data.py            # vytváří btc_price.csv, etf_data.csv
+├── get_etfdata_webscraping.py    # vytváří etf_flows.csv
+├── get_nodes_geo.py              # vytváří nodes_geo.csv
+├── countries_eng_cs.py           # vytváří dim_countries.csv
 └── *.csv                         # data pro Power BI
 ```
  
@@ -106,7 +106,7 @@ Report načítá data z lokálních CSV souborů pomocí Power Query parametru `
  
 1. Stáhni si repozitář (případně nejdřív obnov data podle sekce [Získání dat](#získání-dat)).
 2. Otevři `.pbix` soubor v Power BI Desktop.
-3. V horní liště klikni na **Transformovat data → Upravit parametry** (*Transform data → Edit parameters*).
+3. V horní liště klikni na **Transformovat data > Upravit parametry** (*Transform data > Edit parameters*).
 4. Do pole **`SlozkaDat`** vlož lokální cestu ke složce s CSV včetně koncového zpětného lomítka, např. `C:\Users\Jmeno\engeto-projekt-5-powerbi\`.
 5. Potvrď **OK** a klikni na **Použít změny** (*Apply changes*).
 6. Při prvním obnovení se Power BI může zeptat na úrovně soukromí nebo přihlášení k `open.er-api.com`. Zvol anonymní přístup.
@@ -155,7 +155,7 @@ An interactive Power BI report on the Bitcoin price, mining pools, network nodes
 | [Bitnodes API](https://bitnodes.io/api/) | network node snapshot (limit of 10 requests per day) |
 | [Yahoo Finance](https://finance.yahoo.com) | BTC price, ETF prices and volumes |
 | [Farside Investors](https://farside.co.uk/bitcoin-etf-flow-all-data/) | daily ETF capital flows (web scraping) |
-| [open.er-api.com](https://open.er-api.com) | current USD → CZK / EUR exchange rates (fetched by Power BI on refresh) |
+| [open.er-api.com](https://open.er-api.com) | current USD/CZK and USD/EUR exchange rates (fetched by Power BI on refresh) |
  
 ## Requirements
  
@@ -174,12 +174,12 @@ engeto-projekt-5-powerbi/
 ├── requirements.txt
 ├── BTC_PowerBI.pbix
 ├── docs/preview.png              # report preview in README
-├── get_blocks.py                 # → bitcoin_blocks.csv
-├── get_pools_geo.py              # → pools_geo.csv (reads bitcoin_blocks.csv)
-├── get_market_data.py            # → btc_price.csv, etf_data.csv
-├── get_etfdata_webscraping.py    # → etf_flows.csv
-├── get_nodes_geo.py              # → nodes_geo.csv
-├── countries_eng_cs.py           # → dim_countries.csv
+├── get_blocks.py                 # creates bitcoin_blocks.csv
+├── get_pools_geo.py              # creates pools_geo.csv (reads bitcoin_blocks.csv)
+├── get_market_data.py            # creates btc_price.csv, etf_data.csv
+├── get_etfdata_webscraping.py    # creates etf_flows.csv
+├── get_nodes_geo.py              # creates nodes_geo.csv
+├── countries_eng_cs.py           # creates dim_countries.csv
 └── *.csv                         # data for Power BI
 ```
  
@@ -233,7 +233,7 @@ The report loads data from local CSV files using the Power Query parameter `Sloz
  
 1. Clone or download the repository (optionally refresh the data first, see [Getting the data](#getting-the-data)).
 2. Open the `.pbix` file in Power BI Desktop.
-3. On the top ribbon click **Transform data → Edit parameters** (in a Czech UI: *Transformovat data → Upravit parametry*).
+3. On the top ribbon click **Transform data > Edit parameters** (in a Czech UI: *Transformovat data > Upravit parametry*).
 4. Enter the local path to the folder with the CSV files into the **`SlozkaDat`** field, including the trailing backslash, e.g. `C:\Users\Name\engeto-projekt-5-powerbi\`.
 5. Confirm with **OK** and click **Apply changes**.
 6. On the first refresh, Power BI may ask about privacy levels or credentials for `open.er-api.com`. Choose anonymous access.

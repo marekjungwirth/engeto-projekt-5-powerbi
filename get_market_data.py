@@ -15,7 +15,7 @@ ETF_START = "2024-01-10"
 ETF_TICKERS = [
     "IBIT", "FBTC", "ARKB", "BITB", "BTCO",
     "HODL", "BRRR", "EZBC", "BTCW", "DEFI", "GBTC",
-    "BTC",  # Grayscale Bitcoin Mini Trust (ticker is literally "BTC")
+    "BTC",  # Grayscale Mini Trust
     "MSBT",
 ]
 
